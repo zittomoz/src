@@ -1,5 +1,5 @@
 class CLIENT:
-    TOKEN = "MTMyODA4MzE5Nzg0MTYzNzQxNw.GevUfT.ZWEfZcGwlvM_FvRydxJYTbuVXNOxniF4CbyUqM"
+    TOKEN = ""
     WARP = "http://127.0.0.1:4000"
 
 
